@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs4FreeOnline</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135768.png">
+</head>
+<body>
+    <header class="fade-in">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135768.png" alt="Jobs4FreeOnline Logo" class="logo">
+        <h1 class="site-title">Jobs4FreeOnline</h1>
+        <p class="site-subtitle">Your gateway to free job opportunities online</p>
+    </header>
+    <section class="hero fade-in" data-delay="0.2s">
+        <h1>Welcome to Jobs4FreeOnline</h1>
+        <p>Find and apply for jobs online, absolutely free. Start your career journey with us today!</p>
+    </section>
+
+    <section class="contact fade-in" id="contact" data-delay="1.2s">
+        <h2>Contact Us</h2>
+        <p>Have questions or need help? Reach out to our team and we'll get back to you soon!</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+    </section>
+
+    <section class="cta fade-in" data-delay="0.4s">
+        <h2>Ready to Start?</h2>
+        <p>Take the next step in your career journey. Join our community or start searching for jobs now!</p>
+        <a href="#" class="btn-secondary">Start Working Now</a>
+        <a href="#resume-box" class="btn-warning">Join</a>
+        <a href="#resume-box" class="btn-secondary">Start Working Now</a>
+    </section>
+
+    <section id="resume-box" class="fade-in" data-delay="0.6s">
+        <h2>Send Your Resume</h2>
+        <p>Upload your resume and let employers find you!</p>
+        <form class="resume-form">
+            <label for="resume-upload" class="resume-upload-box">
+                <span class="resume-upload-text">Click or drag file to upload</span>
+                <input id="resume-upload" type="file" accept=".pdf,.doc,.docx">
+                <span class="resume-upload-accepted">Accepted: PDF, DOC, DOCX</span>
+            </label>
+            <button type="submit" class="btn-primary">Send Resume</button>
+        </form>
+    </section>
+
+    <section class="about fade-in" data-delay="0.8s">
+        <h2>About Us</h2>
+        <p class="about-text">
+            Jobs4FreeOnline is dedicated to connecting job seekers with genuine, no-cost employment opportunities across various industries. Our mission is to make job searching accessible and transparent for everyone, everywhere. We believe in empowering individuals by providing a platform that is easy to use, trustworthy, and always free.
+        </p>
+        <p class="about-text">
+            Whether you're starting your career, looking for a change, or seeking remote work, our platform is here to support your journey. Join our community and discover your next opportunity today!
+        </p>
+    </section>
+
+    <section class="gallery fade-in" data-delay="1s">
+        <h2>Success Stories</h2>
+        <p>See how Jobs4FreeOnline has helped people find jobs and happiness!</p>
+        <div class="gallery-images">
+            <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=facearea&w=300&h=200" alt="Happy person 1">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=facearea&w=300&h=200" alt="Happy person 2">
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=facearea&w=300&h=200" alt="Happy person 3">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=facearea&w=300&h=200" alt="Happy person 4">
+        </div>
+    </section>
+
+    <script>
+        // Animate fade-in sections with delay
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeEls = document.querySelectorAll('.fade-in');
+            fadeEls.forEach((el, i) => {
+                let delay = el.getAttribute('data-delay') || (i * 0.2) + 's';
+                el.style.animationDelay = delay;
+            });
+        });
+    </script>
+</body>
+</html>
